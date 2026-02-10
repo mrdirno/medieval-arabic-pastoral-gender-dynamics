@@ -1,0 +1,77 @@
+{
+  "book_id": "medieval-arabic-pastoral-gender-dynamics",
+  "title": "The Mountain's Last Breath",
+  "tagline": "In a high mountain village, a shepherdess tends her flock and her father's legacy, challenging the silent laws of men and land in a quiet, daily revolution.",
+  "target_words": 67023,
+  "actual_words": 67023,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inheritance and Legacy",
+    "Gender and Autonomy",
+    "Man and Nature",
+    "Silence and Voice"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Bite of the Mountain",
+      "words": 5585
+    },
+    {
+      "ch": 2,
+      "title": "A Sentinel of Rosewater",
+      "words": 5585
+    },
+    {
+      "ch": 3,
+      "title": "The Treachery of Thaw",
+      "words": 5585
+    },
+    {
+      "ch": 4,
+      "title": "A Stone in the Shoe",
+      "words": 5585
+    },
+    {
+      "ch": 5,
+      "title": "The Silence of Men",
+      "words": 5585
+    },
+    {
+      "ch": 6,
+      "title": "The Measure of a Gaze",
+      "words": 5585
+    },
+    {
+      "ch": 7,
+      "title": "The Warmth of Broken Bread",
+      "words": 5585
+    },
+    {
+      "ch": 8,
+      "title": "A Nail in the Dawn",
+      "words": 5585
+    },
+    {
+      "ch": 9,
+      "title": "The Ochre Seal",
+      "words": 5585
+    },
+    {
+      "ch": 10,
+      "title": "A Victory of Dust",
+      "words": 5585
+    },
+    {
+      "ch": 11,
+      "title": "Channels in the Snow",
+      "words": 5585
+    },
+    {
+      "ch": 12,
+      "title": "The Mountain's Last Breath",
+      "words": 5585
+    }
+  ]
+}
